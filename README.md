@@ -1,2 +1,2 @@
 # wander-lust-
-this is hotel booking website
+this is hotel booking website.
